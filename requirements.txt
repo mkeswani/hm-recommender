@@ -1,0 +1,13 @@
+polars
+pyarrow
+numpy
+pandas
+scikit-learn
+lightgbm
+torch
+faiss-cpu
+sentence-transformers
+kaggle
+pytest
+matplotlib
+jupyter
