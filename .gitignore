@@ -223,10 +223,10 @@ __marimo__/
 .streamlit/secrets.toml
 
 # project-specific
-data/
+/data/
 *.parquet
 *.csv
 *.zip
-models/
+/models/
 .venv/
 .ipynb_checkpoints/
