@@ -10,9 +10,9 @@ SAMPLE_FRACTION = 0.05
 
 
 ## Training, validation and test weeks for the dev sample. We will use 2 weeks of training data, 1 week of validation data and 1 week of test data.
-train_weeks = [date(2020, 8, 26), date(2020, 9, 2)]
-valid_week = date(2020, 9, 9)
-test_week = date(2020, 9, 16)
+TRAIN_WEEKS = [date(2020, 8, 26), date(2020, 9, 2)]
+VALID_WEEKS = date(2020, 9, 9)
+TEST_WEEKS = date(2020, 9, 16)
 
 
 ## Data checks for transactions table
